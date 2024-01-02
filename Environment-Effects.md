@@ -82,8 +82,8 @@ ranged) effects use this property differently.
 ## Heat Effects
 
 - in nether: +12
-- deep (0 > y ≥ -25): +4 
-- deeper (-25 > y): +8
+- deep (0 ≥ y > -25): +4 
+- deeper (-25 ≥ y): +8
 - on hot block*: +4
 - sprinting*: + 4
 - being in hot biomes (defined by the metabolism/hot_biomes tag) with sky visible: + 8
@@ -93,8 +93,8 @@ ranged) effects use this property differently.
 
 - in the end: -10
 - in the deep dark: -20
-- high (100 ≤ y < 125): -4
-- higher (125 ≤ y < 150): -8
+- high (100 < y ≤ 125): -4
+- higher (125 < y ≤ 150): -8
 - highest (150 < y): -12
 - in complete darkness*: -4 
 - in snowy weather*: -8
