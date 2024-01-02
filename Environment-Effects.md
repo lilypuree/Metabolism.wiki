@@ -17,7 +17,7 @@
 
 ***
 
-# Example 
+# Examples
 
 - [Heat effect (nether)](https://github.com/lilypuree/Metabolism/blob/1.20.1/src/main/resources/data/metabolism/environment_effects/in_nether.json)
 - [Additive effect (water)](https://github.com/lilypuree/Metabolism/blob/1.20.1/src/main/resources/data/metabolism/environment_effects/in_water.json)
