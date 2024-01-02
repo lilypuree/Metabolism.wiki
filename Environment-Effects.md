@@ -27,7 +27,7 @@
 
 # Properties
 
-### 1. Conditions
+### 1. `conditions`
 
 A [predicate](https://minecraft.wiki/w/Predicate), or a list of predicates that must all pass for the effect to be applied. Ranged and local(non- 
 ranged) effects use this property differently.
@@ -42,7 +42,7 @@ ranged) effects use this property differently.
     For ranged effects, the predicate must be a single **location_check** condition, which will be evaluated for positions surrounding the player within 
     the specified range.
 
-### 2. Additivity
+### 2. `is_additive`
 
 - When `is_additive` is `true`, the environment effect will be applied on top of other effects. 
 
@@ -51,21 +51,21 @@ ranged) effects use this property differently.
 
     additivity is set to `false` if not specified.
 
-### 3. Resistivity
+### 3. `is_resistance`
 
 - Set `is_resistance` to `true` to create resistances. 
 - positive heat target = cold resistance (raises temperature)
 - negative heat target = heat resistance (lowers temperature)
  
-### 4. Range
+### 4. `range`
  
 - Set a positive number to create a ranged effect.
 
-### 5. Heat Target
+### 5. `heat_target`
 
-### 6. Warmth effect
+### 6. `warmth_effect`
 
-### 7. Night multiplier
+### 7. `night_multiplier`
 
 ***
 
