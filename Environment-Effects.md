@@ -67,9 +67,11 @@ ranged) effects use this property differently.
 
 ### 7. Night multiplier
 
+***
+
 # List of all Environment Effects 
 
-- * indicates additive effects
+- \* indicates additive effects
 - armor resistance is applied when at least one piece is equipped.
 
 ## Warmth Effects
