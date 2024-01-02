@@ -14,5 +14,6 @@
 
 - When subject to various environment effects, a part of the warmth bar will be converted to heat orbs, impacting health regeneration.
 - The amount of heat you have will converge towards the combined heat target(link) of environment effects. 
+- Red orbs indicate hotness, Blue orbs coldness. 
 - Will go back to 0 if no effects are being applied.
 
