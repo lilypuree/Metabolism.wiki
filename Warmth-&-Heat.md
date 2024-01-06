@@ -2,15 +2,20 @@
 
 https://github.com/lilypuree/Metabolism/assets/38712797/08becf99-ef09-49c1-83a5-00f96984ce04
 
+Metabolism replaces the vanilla food bar with the warmth bar. In place of the meat shanks are the yellow warmth orbs. Warmth orbs can be full, half full, empty or be replaced with heat orbs. 
 
+## Regenerating Health with Warmth
 
-- Metabolism replaces the vanilla food bar with the warmth bar, with warmth orbs in place of the meat shanks. Warmth orbs can be full, half full, empty or be replaced with heat orbs. 
 - Warmth is used to regenerate health naturally. 
-- (warmth) > ![health](https://minecraft.wiki/images/EnvSprite_heart.png?8a428&format=original) 
-- Fast regeneration: 1(half_warmth) → 1(![half heart](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) every 0.5s.
 
-- (warmth) < ![health](https://minecraft.wiki/images/EnvSprite_heart.png?8a428&format=original)
-- Slow regeneration: 1(half_warmth) → 1(![half heart](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) every 2s.
+#### Fast Regeneration (warmth > health)
+- 1 warmth (half orb) -> 1 health (half heart) every 0.5s.
+
+#### Slow Regeneration (warmth < health)
+- 1 warmth -> 1 health every 2s.
+
+## Gaining Warmth
+
 
 # Heat orbs
 
