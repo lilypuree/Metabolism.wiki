@@ -1,6 +1,8 @@
 # The Warmth Bar
 
-(place image here)
+https://github.com/lilypuree/Metabolism/assets/38712797/08becf99-ef09-49c1-83a5-00f96984ce04
+
+
 
 - Metabolism replaces the vanilla food bar with the warmth bar, with warmth orbs in place of the meat shanks. Warmth orbs can be full, half full, empty or be replaced with heat orbs. 
 - Warmth is used to regenerate health naturally. 
