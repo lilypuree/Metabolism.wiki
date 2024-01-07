@@ -4,7 +4,7 @@ Activities such as mining, sprinting, attacking or taking damage increases `food
 
 # Metabolization
 
-When the progress bar is full and the warmth bar is not, food and hydration is consumed to generate warmth. By default the metabolization equation is
+When the progress bar is full and the warmth bar is not, food and hydration is consumed to generate warmth. The metabolization equation is
 
 1 food + 1 hydration ->  1 warmth
 
