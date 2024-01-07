@@ -1,18 +1,18 @@
+# Overview
+
+Other than replacing the vanilla food shanks with warmth orbs, Metabolism adds a new HUD display to show various aspects of the mod. You can configure the visibility and position of the hud in the client configs.
+
 # Parts of the HUD
 
 ![labelled image of the hud](https://github.com/lilypuree/Metabolism/assets/38712797/ac9e5aed-8d35-484f-a39d-1b6a2e1b324e)
 
-1. Food bar
-2. Hydration bar
-3. Warmth generation indicator
-4. Metabolization progress bar
-5. Heat drain indicator
+## 1. Food bar | 2. Hydration bar
 
-# The Food & Hydration bar
+### How to read the bars
 
-## How to read the bar
+Each bar shows how much food or hydration you currently have, up to a maximum of 99.
 
- The food and hydration bars can be confusing at first. [See the bars in action] to see how it works. 
+The food and hydration bars can be confusing at first. [See the bars in action] to see how it works. 
 
 Any two-digit number `10a + b` will be represented by `a` tens and `b` ones. Each of the 9 sections of the food / hydration bars can represent both ones and tens at the same time, by the four states in the table below.
 
@@ -27,12 +27,14 @@ Thus the HUD in the image above has 48 food and 52 hydration.
 
 In practice, the actual value of the bar hardly matters, so even if you can't decipher what the bars represent immediately, don't worry. Just take care of it when it is completely empty, full, or if one bar is much higher than another (the more visible tens matter) 
 
+## 3. The Metabolization Progress Bar
 
+This bar, and the warmth generation indicator(4) is related to metabolization, another key aspect of the mod. 
 
+## 4. The Warmth generation Indicator
 
+## 5. The Heat Drain Indicator
 
-
-
-
+This indicator will light up when you are hot or cold, with the corresponding heat orb. The animated arrows on each side of the indicator shows whether food or hydration is being drained due to the heat. The speed of the drain animation depends on the drain speed, which increases with the amount of heat you currently have.   
 
 
