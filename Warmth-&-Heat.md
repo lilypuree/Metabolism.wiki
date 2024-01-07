@@ -6,16 +6,18 @@ Metabolism replaces the vanilla food bar with the warmth bar. In place of the me
 
 ## Regenerating Health with Warmth
 
-- Warmth is used to regenerate health naturally. 
+Warmth is used to regenerate health naturally. The regeneration speed depends on how much warmth you have relative to the current health.
 
-#### Fast Regeneration (warmth > health)
-- 1 warmth (half orb) -> 1 health (half heart) every 0.5s.
+ | Type | Condition | Description | 
+ | --- | --- | --- |
+ | Fast Regeneration | warmth > health | 1 warmth -> 1 health every 0.5s |
+ | Slow Regeneration | warmth < health | 1 warmth -> 1 health every 2s |
 
-#### Slow Regeneration (warmth < health)
-- 1 warmth -> 1 health every 2s.
 
 ## Gaining Warmth
 
+- [Some environment effects](https://github.com/lilypuree/Metabolism/wiki/Environment-Effects#warmth-effects) give warmth.
+- 
 
 # Heat orbs
 
