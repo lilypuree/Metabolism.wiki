@@ -27,13 +27,13 @@ Thus the HUD in the image above has 48 food and 52 hydration.
 
 In practice, the actual value of the bar hardly matters, so even if you can't decipher what the bars represent immediately, don't worry. Just take care of it when it is completely empty, full, or if one bar is much higher than another (the more visible tens matter) 
 
-## 3. The Metabolization Progress Bar
+## 3. Metabolization Progress Bar
 
 This bar, and the warmth generation indicator(4) is related to metabolization, another key aspect of the mod. 
 
-## 4. The Warmth generation Indicator
+## 4. Warmth generation Indicator
 
-## 5. The Heat Drain Indicator
+## 5. Heat Drain Indicator
 
 This indicator will light up when you are hot or cold, with the corresponding heat orb. The animated arrows on each side of the indicator shows whether food or hydration is being drained due to the heat. The speed of the drain animation depends on the drain speed, which increases with the amount of heat you currently have.   
 
