@@ -32,10 +32,16 @@ Unlike other effects, the metabolism effect will not be overridden when gaining 
 
 The resulting metabolism effect will last 35 seconds in total, level 1 for the first 5 seconds then dropping to a level 0 effect.
 
-Effect levels  The effective warmth generated each second is like below. 
+Higher level effects give more progress per tick, causing more frequent metabolizations. The effective warmth generated each second increases linearly with the level. 
 
-- level 0: 0.5 warmth/s
-- level 1: 1.0 warmth/s
-- level 2: 1.5 warmth/s
-- level 3: 2.0 warmth/s
+ | Effect Sources | Effect Level | Effective Warmth/s |
+ | --- | --- | --- |
+ | normal food | 0 | 0.5 |
+ | golden carrots/apples | 1 | 1.0 |
+ | enchanted golden apples | 2| 1.5 |
+ | no in-game sources | 3 | 2.0 |
+
+and so on.
+
+
 
