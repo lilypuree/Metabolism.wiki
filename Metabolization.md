@@ -22,3 +22,20 @@ If it is not possible to generate warmth, food and hydration will not be consume
 
 # The Metabolism Effect
 
+Metabolism adds a new effect called metabolism, obtained by eating foods that give warmth. Having this effect will cause `progress` to increase continuously. 
+
+Unlike other effects, the metabolism effect will not be overridden when gaining another metabolism effect. All effects are saved and will be executed consecutively, stronger effects first. For an example, if the following effects are gained,
+
+- Effect A: level 0, duration 10s
+- Effect B: level 0, duration 20s
+- Effect C: level 1, duration 5s
+
+The resulting metabolism effect will last 35 seconds in total, level 1 for the first 5 seconds then dropping to a level 0 effect.
+
+Effect levels  The effective warmth generated each second is like below. 
+
+- level 0: 0.5 warmth/s
+- level 1: 1.0 warmth/s
+- level 2: 1.5 warmth/s
+- level 3: 2.0 warmth/s
+
